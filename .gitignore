@@ -4,6 +4,10 @@
 build/
 out/
 classes/
+/caches/
+/daemon/
+/native/
+/wrapper/
 
 # eclipse
 
