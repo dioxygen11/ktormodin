@@ -2,8 +2,6 @@
 
 A small server-side Fabric mod that stops farmland from being trampled.
 
-mod เล็ก ๆ ฝั่ง server ที่กันไม่ให้ farmland พังเมื่อถูกเหยียบ ([อ่านภาษาไทย](#ภาษาไทย))
-
 ## Features
 
 - Farmland stays farmland when players or mobs jump or fall on it
@@ -40,15 +38,7 @@ You need JDK 21.
 
 The mod is written to `build/libs/`.
 
-Development notes are in [STATUS.md](STATUS.md) (Thai).
-
-## ภาษาไทย
-
-mod เล็ก ๆ ฝั่ง server ที่กันไม่ให้ farmland พังเมื่อถูกเหยียบ
-
-- ผู้เล่นหรือ mob กระโดดหรือตกลงบน farmland แล้วดินไม่พัง
-
-**วิธีลง:** ลง Fabric Loader แล้วโหลดไฟล์ `.jar` ที่ตรงกับเวอร์ชัน Minecraft จาก [Releases](https://github.com/dioxygen11/ktormodin/releases) ไปใส่ในโฟลเดอร์ `mods` รุ่น 2.0.0 ไม่ต้องใช้ Fabric API แต่รุ่น 1.0.0 ต้องใช้ ข้อจำกัดและแผนพัฒนาอยู่ใน [STATUS.md](STATUS.md)
+Development notes are in [STATUS.md](STATUS.md).
 
 ## License
 
