@@ -52,4 +52,4 @@ mod เล็ก ๆ ฝั่ง server ที่กันไม่ให้ fa
 
 ## License
 
-[CC0 1.0](LICENSE)
+[MIT](LICENSE)
